@@ -1,68 +1,81 @@
 
 * {
+  margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
 body {
-      font-family: 'Montserrat';
-      margin: 0;
-      padding: 40px;
-      color: #4b2c20;
-    }
-    img {
-      max-width: 100%;
+  font-family: 'Montserrat', sans-serif;
+  color: #4b2c20;
 }
-.title {
-      height: 722px;
-      margin-bottom: 20px;
-    }
-.title .orange {
-    color: #F37F34;
+
+img {
+  display: block;
+  max-width: 100%;
 }
+
+.info {
+  height: 722px;
+  margin-bottom: 20px;
+}
+
+.title span {
+  color: #F37F34;
+}
+
 .container {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      max-width: 1170px;
-      height: 722px;
-      margin: 0 auto;
-      gap: 40px;
-    }
+  margin: 0 auto;
+  padding: 0 15px;
+  max-width: 1170px;
+}
 
-.text-block {
-      flex: 1;
-    }
+.advise {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  height: 722px;
+}
 
-    h1 {
-      font-size: 16px;
-      margin-bottom: 20px;
-      font-family: 'Montserrat';
-      font-style: normal;
-      font-weight: 700;
-      font-size: 72px;
-      line-height: 110%;
-      letter-spacing: 0.01em;
-    }
+.title {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 72px;
+  line-height: 110%;
+  letter-spacing: 0.01em;
+}
 
-    p {
-      font-size: 16px;
-      margin-bottom: 20px;
-      font-family: 'Montserrat';
-    }
+@media screen and (max-width: 768px) {
+  .title {
+    flex-direction: row;
+    font-size: 24px;
+  }
+}
 
-    ul {
-      padding-left: 20px;
-      font-size: 16px;
-    }
+.info-block p {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
 
-    ul li {
-      margin-bottom: 8px;
-    }
+.info-block ul {
+  margin-top: 20px;
+  padding-left: 20px;
+  font-size: 16px;
+}
 
-.image-block img {
-      max-width: 575px;
-      max-height: 722px;
-      height: auto;
-      display: block;
-    }
+.info-block ul li {
+  margin-bottom: 8px;
+}
+
+.image-block {
+  max-width: 575px;
+  max-height: 722px;
+  height: auto;
+}
 
